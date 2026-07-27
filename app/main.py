@@ -14,9 +14,8 @@ from langchain_groq import ChatGroq
 # ===========================
 # Load Environment Variables
 # ===========================
-from pathlib import Path
 
-load_dotenv(Path(__file__).parent.parent / ".env")
+load_dotenv()   # Loads .env locally, Railway uses its own environment variables
 
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 
