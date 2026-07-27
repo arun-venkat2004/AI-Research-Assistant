@@ -20,7 +20,7 @@ load_dotenv()   # Loads .env locally, Railway uses its own environment variables
 GROQ_API_KEY = os.getenv("GROQ_API_KEY")
 
 if not GROQ_API_KEY:
-    raise Exception("GROQ_API_KEY not found in .env file")
+    raise Exception("GROQ_API_KEY not found")
 
 # ===========================
 # FastAPI App
